@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Project specific data (generated)
+gestures/
+hist
+gesture_db.db
+cnn_model_keras2.h5
+train_images
+train_labels
+val_images
+val_labels
+test_images
+test_labels
+
+# IDEs and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
